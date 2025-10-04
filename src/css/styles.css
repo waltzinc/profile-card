@@ -1,0 +1,99 @@
+body {
+    background-color: hsl(185, 75%, 39%);
+    background-image: url('../images/bg-pattern-top.svg'), url('../images/bg-pattern-bottom.svg');
+    background-repeat: no-repeat, no-repeat;
+    background-size: 60vw 60vw, 70vw 70vw;
+    background-position: -10vw -30vw, 46vw 25vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Kumbh Sans', sans-serif;
+}
+
+.user-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #ffffff;
+    width: min(450px, 90%);
+    border-radius: 15px;
+    box-shadow: 0 20px 30px rgba(0,0,0,0.15);
+    gap: 30px;
+}
+
+.card-header {
+    background-image: url('../images/bg-pattern-card.svg');
+    background-repeat: no-repeat;
+    background-size: cover;       /* ocupa toda a área */
+    background-position: center;
+    width: 100%;
+    height: 180px;                /* ajusta a altura da parte superior do card */
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;        /* puxa o avatar para a borda inferior do header */
+    overflow: visible;
+}
+
+.avatar {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    border: 6px solid #fff;
+    object-fit: cover;
+    margin-bottom: -44px;         /* metade da altura do avatar para sobreposição */
+}
+
+.card-about {
+    padding-top: 40px; 
+}
+
+.card-about h1 {
+    font-size: 22px;
+    color: hsl(218, 44%, 22%);
+    margin-bottom: 8px;
+}
+
+.card-about h1 span {
+    color: hsl(228, 12%, 48%);
+    font-weight: 400;
+    margin-left: 5px;
+}
+
+.card-about p {
+    color: hsl(228, 12%, 48%);
+    font-size: 18px;
+    margin: 0 30px;
+}
+
+.card-stats {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    border-top: 1px solid hsl(227, 10%, 46%);
+    border-bottom: 1px solid hsl(227, 10%, 46%);
+    padding: 30px 20px;
+    gap: 20px;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+ .stat .number {
+    color: hsl(218, 44%, 22%);
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.stat .label {
+    color: hsl(228, 12%, 48%);
+    font-size: 14px;
+    letter-spacing: 1px;
+}
