@@ -1,0 +1,19 @@
+body {
+  background-size: 150vw 150vw, 150vw 150vw;
+  background-position: -110vw -20vw, 65vw 100vw;
+}
+
+@media (min-width: 501px) {
+  body {
+    background-size: 60vw 60vw, 80vw 80vw;
+    background-position: -10vw -30vw, 60vw 50vw;
+  }
+}
+
+@media (min-width: 751px) {
+  body {
+    background-size: 60vw 60vw, 70vw 70vw;
+    background-position: -10vw -30vw, 46vw 25vw;
+  }
+}
+   
