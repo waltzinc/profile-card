@@ -3,3 +3,14 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+:root {
+    --cyan: hsl(185, 75%, 39%);
+    --title: hsl(218, 44%, 22%);
+    --muted: hsl(228, 12%, 48%);
+    --border-muted: hsl(227, 10%, 46%);
+}
+
+body {
+    font-family: 'Kumbh Sans', sans-serif;
+}

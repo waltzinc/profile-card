@@ -1,5 +1,5 @@
 body {
-    background-color: hsl(185, 75%, 39%);
+    background-color: var(--cyan);
     background-image: url('../images/bg-pattern-top.svg'), url('../images/bg-pattern-bottom.svg');
     background-repeat: no-repeat, no-repeat;
     background-size: 60vw 60vw, 70vw 70vw;
@@ -8,7 +8,6 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    font-family: 'Kumbh Sans', sans-serif;
 }
 
 .user-card {
@@ -26,15 +25,15 @@ body {
 .card-header {
     background-image: url('../images/bg-pattern-card.svg');
     background-repeat: no-repeat;
-    background-size: cover;       /* ocupa toda a área */
+    background-size: cover;       
     background-position: center;
     width: 100%;
-    height: 180px;                /* ajusta a altura da parte superior do card */
+    height: 180px;                
     border-top-left-radius: 12px;
     border-top-right-radius: 12px;
     display: flex;
     justify-content: center;
-    align-items: flex-end;        /* puxa o avatar para a borda inferior do header */
+    align-items: flex-end;        
     overflow: visible;
 }
 
@@ -44,7 +43,8 @@ body {
     border-radius: 50%;
     border: 6px solid #fff;
     object-fit: cover;
-    margin-bottom: -44px;         /* metade da altura do avatar para sobreposição */
+    transform: translateY(50%);
+    position: relative;
 }
 
 .card-about {
@@ -53,18 +53,18 @@ body {
 
 .card-about h1 {
     font-size: 22px;
-    color: hsl(218, 44%, 22%);
+    color: var(--title);
     margin-bottom: 8px;
 }
 
-.card-about h1 span {
-    color: hsl(228, 12%, 48%);
+.card-about h1 small.age {
+    color: var(--muted);
     font-weight: 400;
     margin-left: 5px;
 }
 
 .card-about p {
-    color: hsl(228, 12%, 48%);
+    color: var(--muted);
     font-size: 18px;
     margin: 0 30px;
 }
@@ -73,10 +73,11 @@ body {
     display: flex;
     justify-content: space-evenly;
     width: 100%;
-    border-top: 1px solid hsl(227, 10%, 46%);
-    border-bottom: 1px solid hsl(227, 10%, 46%);
+    border-top: 1px solid var(--border-muted);
+    border-bottom: 1px solid var(--border-muted);
     padding: 30px 20px;
     gap: 20px;
+    list-style: none;
 }
 
 .stat {
